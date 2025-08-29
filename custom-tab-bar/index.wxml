@@ -1,0 +1,52 @@
+<!--custom-tab-bar/index.wxml-->
+<view class="tab-bar">
+  <view 
+  wx:for="{{list}}" 
+  wx:key="index" 
+  class="tab-bar-item {{item.bulge?'bulge':''}}" 
+  data-path="{{item.pagePath}}" 
+  data-index="{{index}}" 
+  bind:tap="switchTab">
+    <view  wx:if="item.bulge" class="tab-bar-bulge"></view>
+    <image class="image" src="{{selected == index ? item.selectedIconPath : item.iconPath}}"></image>
+    <view  wx:if="{{item.text}}" style="color: {{selected === index ? selectedColor : color}}" class="tab-bar-view">{{item.text}}</view>
+<!--     
+    <view  class="tab-bar-view" style="color: {{selected === index ? selectedColor : color}}">{{item.text}}</view> -->
+  </view>
+</view>
+<!--custom-tab-bar/index.wxml-->
+<!-- <view class="tab-bar"> -->
+  <!-- 第一个 tab-bar-item -->
+  <!-- <view class="tab-bar-item {{list[0].bulge?'bulge':''}}" data-path="{{list[0].pagePath}}" data-index="0" bind:tap="switchTab">
+    <view wx:if="{{list[0].bulge}}" class="tab-bar-bulge"></view>
+    <image class="image" src="{{selected == 0 ? list[0].selectedIconPath : list[0].iconPath}}"></image>
+    <view wx:if="{{list[0].text}}" style="color: {{selected === 0 ? selectedColor : color}}" class="tab-bar-view">{{list[0].text}}</view>
+  </view> -->
+
+  <!-- 第二个 tab-bar-item -->
+  <!-- <view class="tab-bar-item {{list[1].bulge?'bulge':''}}" data-path="{{list[1].pagePath}}" data-index="1" bind:tap="switchTab">
+    <view wx:if="{{list[1].bulge}}" class="tab-bar-bulge"></view>
+    <image class="image" src="{{selected == 1 ? list[1].selectedIconPath : list[1].iconPath}}"></image>
+    <view wx:if="{{list[1].text}}" style="color: {{selected === 1 ? selectedColor : color}}" class="tab-bar-view">{{list[1].text}}</view>
+  </view> -->
+
+  <!-- 第三个 tab-bar-item -->
+  <!-- <view class="tab-bar-item {{list[2].bulge?'bulge':''}}" data-path="{{list[2].pagePath}}" data-index="2" bind:tap="switchTab">
+    <view wx:if="{{list[2].bulge}}" class="tab-bar-bulge"></view>
+    <image class="image" src="{{selected == 2 ? list[2].selectedIconPath : list[2].iconPath}}"></image>
+    <view wx:if="{{list[2].text}}" style="color: {{selected === 2 ? selectedColor : color}}" class="tab-bar-view">{{list[2].text}}</view>
+  </view> -->
+  <!-- 第四个 tab-bar-item -->
+  <!-- <view class="tab-bar-item {{list[3].bulge?'bulge':''}}" data-path="{{list[3].pagePath}}" data-index="2" bind:tap="switchTab">
+    <view wx:if="{{list[3].bulge}}" class="tab-bar-bulge"></view>
+    <image class="image" src="{{selected == 3 ? list[3].selectedIconPath : list[3].iconPath}}"></image>
+    <view wx:if="{{list[3].text}}" style="color: {{selected === 3 ? selectedColor : color}}" class="tab-bar-view">{{list[3].text}}</view>
+  </view> -->
+  <!-- 第五个 tab-bar-item -->
+  <!-- <view class="tab-bar-item {{list[4].bulge?'bulge':''}}" data-path="{{list[4].pagePath}}" data-index="4" bind:tap="switchTab">
+    <view wx:if="{{list[4].bulge}}" class="tab-bar-bulge"></view>
+    <image class="image" src="{{selected == 4 ? list[4].selectedIconPath : list[4].iconPath}}"></image>
+    <view wx:if="{{list[4].text}}" style="color: {{selected === 4 ? selectedColor : color}}" class="tab-bar-view">{{list[4].text}}</view>
+  </view> -->
+  <!-- 可以根据 list 数组的长度继续添加更多 tab-bar-item -->
+<!-- </view> -->

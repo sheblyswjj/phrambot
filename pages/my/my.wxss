@@ -1,0 +1,141 @@
+.container {
+  background: #F5F6FA;
+  padding: 20rpx;
+}
+.scroll-view{
+  padding-bottom: 60px;
+}
+/* 用户信息卡片 */
+.user-card {
+  background: linear-gradient(135deg, #6C5CE7, #48D1CC);
+  border-radius: 20rpx;
+  padding: 40rpx;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10rpx;
+  width: 80%;
+}
+
+.avatar-box {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  border: 4rpx solid white;
+}
+
+.user-info {
+  margin-left: 30rpx;
+  color: white;
+}
+
+.username {
+  font-size: 38rpx;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+/* 功能网格 */
+.func-grid {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20rpx;
+  margin-bottom: 30rpx;
+  width: 85%;
+}
+
+.func-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.symbol {
+  font-size: 60rpx;
+  margin-bottom: 15rpx;
+}
+
+/* 菜单样式 */
+.section-card {
+  background: white;
+  border-radius: 20rpx;
+  margin-bottom: 40rpx;
+  width: 92%;
+}
+
+.section-title {
+  color: #6C5CE7;
+  font-weight: bold;
+  padding: 25rpx 30rpx;
+  border-bottom: 2rpx solid #EEE;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 25rpx 30rpx;
+  border-bottom: 2rpx solid #EEE;
+}
+
+.dot {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  margin-right: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.blue { background: #6C5CE7; color: white }
+.green { background: #00B894; color: white }
+.purple { background: #6C5CE7; color: white }
+.orange { background: #FF7675; color: white }
+.gray { background: #636E72; color: white }
+.pink { background: #FD79A8; color: white }
+.cyan { background: #00CEC9; color: white }
+
+.arrow {
+  margin-left: auto;
+  color: #6C5CE7;
+  font-size: 50rpx;
+}
+
+/* 底部导航 */
+.nav-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 25rpx 0;
+  box-shadow: 0 -4rpx 20rpx rgba(0,0,0,0.05);
+}
+
+.nav-item {
+  color: #636E72;
+  font-size: 28rpx;
+}
+
+.active {
+  color: #6C5CE7;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #FF7675;
+  font-weight: bold;
+}
+
+/* 交互状态 */
+.add text {
+  color: #6C5CE7;
+  font-weight: bold;
+}

@@ -1,0 +1,110 @@
+/* box.wxss */
+.container {
+  background: #f8faff;
+  padding: 32rpx;
+  height: 100vh; /* 确保高度填满整个视口 */
+  box-sizing: border-box; /* 防止padding影响高度计算 */
+}
+
+.main-content {
+  min-height: 100%; /* 确保内容高度足够 */
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 48rpx;
+  background: #ffffff;
+  border-radius: 56rpx;
+  padding: 24rpx 32rpx;
+  box-shadow: 0 8rpx 24rpx rgba(143, 102, 214, 0.12);
+}
+
+.search-input {
+  flex: 1;
+  font-size: 28rpx;
+  color: #444;
+}
+
+.icon-group {
+  display: flex;
+  gap: 48rpx;
+}
+
+.icon-btn {
+  font-size: 44rpx;
+  color: #7854F7;
+}
+
+.grid-2col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32rpx;
+}
+
+.medicine-card {
+  background: white;
+  border-radius: 32rpx;
+  padding: 40rpx;
+  position: relative;
+  box-shadow: 0 8rpx 24rpx rgba(120, 84, 247, 0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 36rpx;
+}
+
+.category-icon {
+  font-size: 56rpx;
+  line-height: 1;
+}
+
+.status-tag {
+  background: #FF5A5F;
+  color: white;
+  font-size: 24rpx;
+  padding: 8rpx 24rpx;
+  border-radius: 99rpx;
+}
+
+.medicine-name {
+  display: block;
+  font-size: 32rpx;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 28rpx;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stock-info {
+  color: #666;
+  font-size: 24rpx;
+}
+
+.action-btn {
+  font-size: 40rpx;
+  color: #7854F7;
+}
+
+.float-action {
+  position: fixed;
+  right: 48rpx;
+  bottom: 160rpx;
+  width: 100rpx;
+  height: 100rpx;
+  background: linear-gradient(135deg, #7854F7 0%, #A45EE9 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 12rpx 36rpx rgba(120, 84, 247, 0.3);
+}

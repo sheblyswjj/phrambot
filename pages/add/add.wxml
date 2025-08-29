@@ -1,0 +1,95 @@
+<!--pages/add/add.wxml-->
+<!--pages/add/add.wxml-->
+<!-- WXML -->
+<view class="container">
+  <!-- 表单项 -->
+  <form class="form">
+    <!-- 药物名称 -->
+    <view class="form-item">
+      <text class="required">*</text>
+      <input 
+        name="medicineName" 
+        placeholder="请输入药物名称" 
+        placeholder-class="placeholder"
+      />
+    </view>
+
+    <!-- 余量信息 -->
+    <view class="form-item-column">
+      <text>余量</text>
+      <input
+        name="quantity"
+        type="number"
+        placeholder="请输入余量"
+        placeholder-class="placeholder"
+      />
+      <view class="warning">
+        <text>余量预警</text>
+        <text class="warning-num">0</text>
+      </view>
+    </view>
+
+    <!-- 选择器组 -->
+    <view class="select-group">
+      <picker name="medicineBox" mode="selector" bindchange="bindBoxChange">
+        <view class="select-item">
+          <text>药箱</text>
+          <view class="select-right">
+            <text class="placeholder">请选择药箱</text>
+            <icon type="arrowright" size="16"/>
+          </view>
+        </view>
+      </picker>
+
+      <picker name="category" mode="selector" bindchange="bindCategoryChange">
+        <view class="select-item">
+          <text>归类</text>
+          <view class="select-right">
+            <text>未归类</text>
+            <icon type="arrowright" size="16"/>
+          </view>
+        </view>
+      </picker>
+
+      <picker name="expireDate" mode="date" bindchange="bindDateChange">
+        <view class="select-item">
+          <text>过期时间</text>
+          <view class="select-right">
+            <text>2025-11-12</text>
+            <icon type="arrowright" size="16"/>
+          </view>
+        </view>
+      </picker>
+    </view>
+
+    <!-- 药物类型图标 -->
+    <view class="icon-group">
+      <view 
+        class="icon-item" 
+        wx:for="{{icons}}" 
+        wx:key="index"
+        bindtap="selectIcon"
+        data-type="{{item.type}}"
+      >
+        <icon type="{{item.icon}}" size="28" color="{{activeType === item.type ? '#09BB07' : '#666'}}"/>
+        <text>{{item.label}}</text>
+      </view>
+    </view>
+
+    <!-- 备注 -->
+    <view class="remark">
+      <textarea 
+        name="remark" 
+        placeholder="备注，如饭前使用" 
+        placeholder-class="placeholder"
+        auto-height
+      />
+    </view>
+  </form>
+
+  <!-- 操作按钮 -->
+  <view class="button-group">
+    <button class="continue-btn">继续添加</button>
+    <button class="save-btn">保存</button>
+  </view>
+</view>

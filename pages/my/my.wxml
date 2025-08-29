@@ -1,0 +1,79 @@
+<!--pages/my/my.wxml-->
+<scroll-view scroll-y="true" class="scroll-view">
+  <view class="container">
+    <!-- 用户信息 -->
+    <view class="user-card">
+      <view class="avatar-box"></view>
+      <view class="user-info">
+        <text class="username">用户名(点击登录/注册)</text>
+        <text class="user-id">ID: 1234567</text>
+      </view>
+    </view>
+
+    <!-- 核心功能 -->
+    <view class="func-grid">
+      <view class="func-item shop">
+        <text class="symbol">🛒</text>
+        <text>商城</text>
+      </view>
+      <view class="func-item medicine">
+        <text class="symbol">💊</text>
+        <text>智能药箱</text>
+      </view>
+      <view class="func-item family">
+        <text class="symbol">👪</text>
+        <text>家庭成员</text>
+      </view>
+      <view class="func-item record">
+        <text class="symbol">📝</text>
+        <text>用药记录</text>
+      </view>
+    </view>
+
+    <!-- 更多功能 -->
+    <view class="section-card">
+      <text class="section-title">更多功能</text>
+      <view class="menu-list">
+        <view class="menu-item">
+          <text class="dot blue"></text>
+          <text>智慧互联</text>
+          <text class="arrow">›</text>
+        </view>
+        <view class="menu-item">
+          <text class="dot green"></text>
+          <text>长辈模式</text>
+          <text class="arrow">›</text>
+        </view>
+        <view class="menu-item add">
+          <text class="dot purple">+</text>
+          <text>添加功能</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 其他功能 -->
+    <view class="section-card">
+      <text class="section-title">其他功能</text>
+      <view class="menu-list">
+        <view class="menu-item">
+          <text class="dot orange"></text>
+          <text>反馈</text>
+        </view>
+        <view class="menu-item">
+          <text class="dot gray"></text>
+          <text>设置</text>
+        </view>
+        <view class="menu-item">
+          <text class="dot pink"></text>
+          <text>版本更新日志</text>
+        </view>
+        <view class="menu-item">
+          <text class="dot cyan"></text>
+          <text>关于我们</text>
+        </view>
+      </view>
+    </view>
+
+
+  </view>
+</scroll-view>

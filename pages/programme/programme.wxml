@@ -1,0 +1,90 @@
+<!--pages/programme/programme.wxml-->
+<!-- <text>pages/programme/programme.wxml</text> -->
+<!-- 按钮容器 -->
+<view class="tab-bar">
+  <view 
+    wx:for="{{tabs}}" 
+    wx:key="index"
+    class="tab-item {{activeIndex === index ? 'active' : ''}}"
+    bindtap="switchTab" 
+    data-index="{{index}}"
+  >
+    {{item}}
+  </view>
+</view>
+
+
+<!-- 内容区域 -->
+<swiper 
+  current="{{activeIndex}}" 
+  bindchange="swiperChange" 
+>
+  <swiper-item wx:for="{{calendarMonths}}" wx:key="year-month">
+    <view class="calendar-container">
+      <view class="header">{{item.year}}年{{item.month + 1}}月</view>
+      <view class="weekdays">
+        <view wx:for="{{['日','一','二','三','四','五','六']}}" wx:key="index" class="weekday">{{item}}</view>
+      </view>
+      <view class="days">
+        <block wx:for="{{item.weeks}}" wx:key="weekIndex">
+          <view class="week-row">
+            <view 
+              wx:for="{{item.days}}" 
+              wx:key="day"
+              class="day {{item.isToday ? 'today' : ''}} {{item.isCurrentMonth ? '' : 'other-month'}}"
+              bindtap="selectDate"
+              data-date="{{item.date}}"
+            >
+              {{item.day}}
+            </view>
+          </view>
+        </block>
+      </view>
+    </view>
+  </swiper-item>
+</swiper>   
+<view class="record-item" style="border: 3px solid #e0e0e0; border-radius: 8px; padding: 12px; margin: 8px 0;">
+  <view class="medicine-info">
+    <text class="medicine-name">盐酸二甲双胍片</text>
+    <text class="dosage">0.5g × 1片</text>
+  </view>
+  <view class="time-status">
+    <text class="time">12:30</text>
+    <text class="status missed">未服用</text>
+  </view>
+</view><view class="record-item" style="border: 3px solid #e0e0e0; border-radius: 8px; padding: 12px; margin: 8px 0;">
+  <view class="medicine-info">
+    <text class="medicine-name">布洛芬胶囊</text>
+    <text class="dosage">0.5g × 1片</text>
+  </view>
+  <view class="time-status">
+    <text class="time">12:30</text>
+    <text class="status missed">已服用</text>
+  </view>
+</view>
+
+
+<!-- 公告模块 -->
+<view class="section" style="margin: 20px 15px; border: 3px solid #F0AD4E; border-radius: 20px;">
+  <view class="section-header" style="padding: 12px; background: #FDF6EC;">
+    <text style="color: #F0AD4E; font-weight: bold;">📢 用药公告</text>
+  </view>
+  <view class="section-content" style="padding: 12px;">
+    <text>1. 本周四下午药房系统升级，取药时间延长至18:00\n2. 新增胰岛素保存注意事项讲座，欢迎报名</text>
+  </view>
+</view>
+
+<!-- 活动模块 -->
+<view class="section" style="margin: 20px 15px; border: 3px solid #5EB95E; border-radius: 10px;">
+  <view class="section-header" style="padding: 12px; background: #F0F9EB;">
+    <text style="color: 5EB95E; font-weight: bold;">🔸健康活动</text>
+  </view>
+  <view class="section-content" style="padding: 12px;">
+    <text>社区卫生服务站的医护人员将为老年人提供免费的健康体检服务，包括测量血压、血糖、心电图、血常规、肝肾功能等项目。</text>
+  </view>
+</view>
+<view class="buttom"></view>
+ 
+
+
+

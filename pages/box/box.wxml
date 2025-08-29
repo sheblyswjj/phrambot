@@ -1,0 +1,31 @@
+<!-- box.wxml -->
+<scroll-view class="container" scroll-y="true">
+  <view class="main-content">
+    <!-- 搜索栏 -->
+    <view class="search-container">
+      <input class="search-input" placeholder="🔍 输入药品名称" />
+    </view>
+
+    <!-- 分类网格 -->
+    <view class="category-container">
+      <view class="grid-2col">
+        <view class="medicine-card" wx:for="{{medicineList}}" wx:key="id">
+          <view class="card-header">
+            <text class="category-icon" bind:tap="pageTo">{{item.icon}}</text>
+            <text class="status-tag" wx:if="{{item.status}}">{{item.status}}</text>
+          </view>
+          <text class="medicine-name">{{item.name}}</text>
+          <view class="card-footer">
+            <text class="stock-info">当前库存：{{item.stock}}</text>
+            <text class="action-btn">📝</text>
+          </view>
+        </view>
+      </view>
+    </view>
+    
+    <!-- 悬浮操作 -->
+
+    <!-- 添加更多内容确保可以滚动 -->
+    <view style="height: 200px;"></view>
+  </view>
+</scroll-view>

@@ -1,0 +1,88 @@
+/* pages/add/add.wxss */
+/* WXSS */
+.container {
+  padding: 20rpx;
+  background: #fff;
+}
+
+.form-item {
+  display: flex;
+  align-items: center;
+  padding: 30rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.required {
+  color: #E64340;
+  margin-right: 10rpx;
+}
+
+.placeholder {
+  color: #999;
+}
+
+.form-item-column {
+  padding: 30rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.warning {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20rpx;
+  color: #666;
+}
+
+.select-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.select-right {
+  display: flex;
+  align-items: center;
+  color: #999;
+}
+
+.icon-group {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.icon-item {
+  width: 33.33%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20rpx 0;
+}
+
+.remark {
+  padding: 30rpx 0;
+}
+
+.button-group {
+  position: fixed;
+  bottom: 40rpx;
+  left: 20rpx;
+  right: 20rpx;
+  display: flex;
+  justify-content: space-between;
+}
+
+.continue-btn {
+  background: #E64340;
+  color: white;
+  width: 48%;
+}
+
+.save-btn {
+  background: #09BB07;
+  color: white;
+  width: 48%;
+}
